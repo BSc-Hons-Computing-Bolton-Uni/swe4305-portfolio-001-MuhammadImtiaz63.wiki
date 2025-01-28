@@ -12,7 +12,7 @@
 ## Input
 ![image](https://github.com/user-attachments/assets/b7be8dfa-fe4c-4873-b3e4-c85a1eba0189)
  
-##Output 
+## Output 
 ![image](https://github.com/user-attachments/assets/8ffd8c37-693c-46ac-8e25-fabd9a6ab8c4)
 
 `Week 2 (iteration/selection)`
