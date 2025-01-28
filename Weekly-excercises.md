@@ -12,6 +12,9 @@
 ## Input
 ![image](https://github.com/user-attachments/assets/b7be8dfa-fe4c-4873-b3e4-c85a1eba0189)
  
+## Output 
+![image](https://github.com/user-attachments/assets/8ffd8c37-693c-46ac-8e25-fabd9a6ab8c4)
+
 # Task 3 
 ## Input 
 ![image](https://github.com/user-attachments/assets/36cc8ff8-8e2b-4400-ac85-5d5eb83859e4)
@@ -19,8 +22,6 @@
 ## Output 
 ![image](https://github.com/user-attachments/assets/a0e7c07d-b2e4-447b-be72-8aedd32ddbdf)
 
-## Output 
-![image](https://github.com/user-attachments/assets/8ffd8c37-693c-46ac-8e25-fabd9a6ab8c4)
 
 `Week 2 (iteration/selection)`
 
