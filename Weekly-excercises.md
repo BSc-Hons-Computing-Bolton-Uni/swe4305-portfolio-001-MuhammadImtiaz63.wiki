@@ -8,7 +8,13 @@
 ## Output
 ![image](https://github.com/user-attachments/assets/2a943dc1-6118-4389-95e5-8438e371f1f0)
 
-##
+# Task 2 
+## Input
+![image](https://github.com/user-attachments/assets/b7be8dfa-fe4c-4873-b3e4-c85a1eba0189)
+ 
+##Output 
+![image](https://github.com/user-attachments/assets/8ffd8c37-693c-46ac-8e25-fabd9a6ab8c4)
+
 `Week 2 (iteration/selection)`
 
 `Week 3 (classes and objects)`
