@@ -22,6 +22,12 @@
 ## Output 
 ![image](https://github.com/user-attachments/assets/a0e7c07d-b2e4-447b-be72-8aedd32ddbdf)
 
+# Task 4 
+## Input
+![image](https://github.com/user-attachments/assets/c2268036-e757-4e0f-9df9-41b499e1abbc)
+ 
+## Output
+![image](https://github.com/user-attachments/assets/27c30ca3-3660-40bc-86a7-4dfedde4062f)
 
 `Week 2 (iteration/selection)`
 
