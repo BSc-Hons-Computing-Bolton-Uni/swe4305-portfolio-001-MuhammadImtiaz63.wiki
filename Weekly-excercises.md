@@ -29,13 +29,14 @@
 ## Output
 ![image](https://github.com/user-attachments/assets/27c30ca3-3660-40bc-86a7-4dfedde4062f)
 
-#Task 5 
+# Task 5 
 ## Input 
 ![image](https://github.com/user-attachments/assets/1986cba9-a50e-4ffa-be7d-69c58aab4c6c)
 
 ## Output
 ![image](https://github.com/user-attachments/assets/3d10eb99-4050-4fac-946b-d3dc74f36084)
 
+# Task 6 
 
 `Week 2 (iteration/selection)`
 
