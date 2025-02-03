@@ -38,8 +38,10 @@
 
 # Task 6 
 ## Input 
+![image](https://github.com/user-attachments/assets/7d2b66a4-0e6a-4bb5-b863-db62ece89768)
 
 ## Output 
+![image](https://github.com/user-attachments/assets/92ef2830-b822-4be6-9984-0eb062ef8d9d)
 
 # Task 7
 ## Input 
