@@ -52,13 +52,17 @@
 
 # Task 8 
 ## Input 
+![image](https://github.com/user-attachments/assets/dc799543-5203-40a8-bfd7-b025b5ab0a8d)
 
 ## Output 
+![image](https://github.com/user-attachments/assets/e3dfee91-43cc-4d24-a771-b262a65e3578)
 
 # Task 9 
 ## Input 
+![image](https://github.com/user-attachments/assets/d93269a1-c683-49b7-85ff-4a5c40a3f849)
 
 ## Output 
+![image](https://github.com/user-attachments/assets/9bb9fecc-9a90-40ad-8f67-97c570592da9)
 
 `Week 2 (iteration/selection)`
 
