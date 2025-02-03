@@ -37,6 +37,24 @@
 ![image](https://github.com/user-attachments/assets/3d10eb99-4050-4fac-946b-d3dc74f36084)
 
 # Task 6 
+## Input 
+
+## Output 
+
+# Task 7
+## Input 
+
+## Output 
+
+# Task 8 
+## Input 
+
+## Output 
+
+# Task 9 
+## Input 
+
+## Output 
 
 `Week 2 (iteration/selection)`
 
