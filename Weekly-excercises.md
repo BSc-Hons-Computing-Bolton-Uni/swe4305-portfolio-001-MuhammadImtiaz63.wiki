@@ -124,32 +124,37 @@ Now extend the previous program to ask the user to choose which number they woul
 For example, the user would input 5 to then see the five-times-table or could then enter 9 for the
 nine-times-table.
 ## Input
+![image](https://github.com/user-attachments/assets/805e6e30-ec65-45df-8614-c578bf57f056)
 
 ## Output
-
+![image](https://github.com/user-attachments/assets/32ccec9c-2a25-4228-a81f-165817cefb2e)
 
 # 6. 
 Extend the previous program to include a 'do while' loop that asks the user if they want to restart
 the program (to see a different times table). If the user does not wish to continue, then the
 program should display an appropriate 'goodbye' message.
 ## Input
+![image](https://github.com/user-attachments/assets/06f825b4-e620-46ee-938e-fb38ac42341e)
 
 ## Output
-
+![image](https://github.com/user-attachments/assets/d9f6166d-0e81-40b8-bac1-29ea0a774f59)
 
 # 7. 
 Write a new program that asks the user to enter an exam mark (0-100). Write conditional
 statements to print out the grade they would achieve from this mark.
 ## Input
+![image](https://github.com/user-attachments/assets/c123ed81-c280-4fc6-95ac-c07e1eb7bc0a)
 
 ## Output
-
+![image](https://github.com/user-attachments/assets/2dd375cf-13ab-4afa-8667-461922563b5d)
 
 # 8. 
 Write a program that will print only even numbers from a loop that repeats 10 times.
 ## Input
+![image](https://github.com/user-attachments/assets/1d85fad7-a9d5-4e4f-9d4d-de1ebb7df4b7)
 
 ## Output
+![image](https://github.com/user-attachments/assets/c38f0659-60c6-43af-b5d8-64d5f4b51f16)
 
 
 `Week 4 (data structures and collections)`
