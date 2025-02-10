@@ -96,7 +96,7 @@ Extend exercise 6 from Week 1 to output a message if the user is 18 or older.
 ![image](https://github.com/user-attachments/assets/bc29a2d3-3357-49b5-b803-f945daf9c2f9)
 
 # 2. 
-2. Write a program that enables a student to enter a letter grade (A, B, C, D, E or F), then convert that
+Write a program that enables a student to enter a letter grade (A, B, C, D, E or F), then convert that
 to a university undergraduate classification (1st, 2:1, 2:2, 3rd, ordinary, fail).
 ## Input
 
