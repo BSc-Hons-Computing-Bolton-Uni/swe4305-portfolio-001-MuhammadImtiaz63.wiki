@@ -21,49 +21,65 @@ entered (for example "Hello Simon!").
 ## Output 
 ![image](https://github.com/user-attachments/assets/8ffd8c37-693c-46ac-8e25-fabd9a6ab8c4)
 
-# Task 3 
+# 3.
+Design a program that asks the user to enter values for the length and height of a rectangle and
+then outputs the perimeter and area of the rectangle to the screen. 
 ## Input 
 ![image](https://github.com/user-attachments/assets/36cc8ff8-8e2b-4400-ac85-5d5eb83859e4)
 
 ## Output 
 ![image](https://github.com/user-attachments/assets/a0e7c07d-b2e4-447b-be72-8aedd32ddbdf)
 
-# Task 4 
+# 4.
+Write a program that calculates and displays the average of two numbers entered. Check this
+program works for whole and decimal values. 
 ## Input
 ![image](https://github.com/user-attachments/assets/c2268036-e757-4e0f-9df9-41b499e1abbc)
  
 ## Output
 ![image](https://github.com/user-attachments/assets/27c30ca3-3660-40bc-86a7-4dfedde4062f)
 
-# Task 5 
+# 5.
+Write a program that allows the user to enter two integer values. The program should then output
+the original order they were entered, then output the values in reverse order (swapped). 
 ## Input 
 ![image](https://github.com/user-attachments/assets/1986cba9-a50e-4ffa-be7d-69c58aab4c6c)
 
 ## Output
 ![image](https://github.com/user-attachments/assets/3d10eb99-4050-4fac-946b-d3dc74f36084)
 
-# Task 6 
+# 6.
+Design a program that allows a user to type in their age. The program should then work out which
+year they were born and output this to the screen. 
 ## Input 
 ![image](https://github.com/user-attachments/assets/7d2b66a4-0e6a-4bb5-b863-db62ece89768)
 
 ## Output 
 ![image](https://github.com/user-attachments/assets/92ef2830-b822-4be6-9984-0eb062ef8d9d)
 
-# Task 7
+# 7.
+Now modify your solution to question 6, and instead ask the user to type in their date of birth. The
+program should then calculate how many days old they are (from today's date). Consider how you
+will store the components of the users date of birth (DOB) - which consists of day, month and year.
 ## Input 
 ![image](https://github.com/user-attachments/assets/1f5b3a7a-3f4a-4f93-8cc1-422f8daaec2d)
 
 ## Output 
 ![image](https://github.com/user-attachments/assets/d8f1a4da-31b2-4878-a3bb-be2fcc43b4dd)
 
-# Task 8 
+# 8.
+Write a program that will convert the number of feet entered to miles. Note: there are 5280 feet to
+1 mile. 
 ## Input 
 ![image](https://github.com/user-attachments/assets/dc799543-5203-40a8-bfd7-b025b5ab0a8d)
 
 ## Output 
 ![image](https://github.com/user-attachments/assets/e3dfee91-43cc-4d24-a771-b262a65e3578)
 
-# Task 9 
+# 9.
+Write a program that will calculate how much interest will be paid on money invested in a savings
+account. The fixed interest rate is 1%. The user should enter the deposit amount and the program
+should display how much money the user will have after the interest is paid at the end of the year. 
 ## Input 
 ![image](https://github.com/user-attachments/assets/d93269a1-c683-49b7-85ff-4a5c40a3f849)
 
