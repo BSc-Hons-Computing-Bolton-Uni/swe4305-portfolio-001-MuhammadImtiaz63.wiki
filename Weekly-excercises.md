@@ -87,7 +87,13 @@ should display how much money the user will have after the interest is paid at t
 ![image](https://github.com/user-attachments/assets/9bb9fecc-9a90-40ad-8f67-97c570592da9)
 
 `Week 2 (iteration/selection)`
+# 1. 
+Extend exercise 6 from Week 1 to output a message if the user is 18 or older.
+## Input
+![image](https://github.com/user-attachments/assets/cd9b11ff-3ad8-4783-b895-a113b44ec07e)
 
+## Output
+![image](https://github.com/user-attachments/assets/bc29a2d3-3357-49b5-b803-f945daf9c2f9)
 `Week 3 (classes and objects)`
 
 `Week 4 (data structures and collections)`
