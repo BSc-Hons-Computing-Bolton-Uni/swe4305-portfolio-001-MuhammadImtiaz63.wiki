@@ -11,7 +11,10 @@ Commit and push your changes to Main.java to your repository.
 ## Output
 ![image](https://github.com/user-attachments/assets/2a943dc1-6118-4389-95e5-8438e371f1f0)
 
-# Task 2 
+# 2.
+Now amend Main.java to enable the program to enter a user's name and store in a variable.
+Change the output of "Hello World!" so that the program outputs a personal greeting to the name
+entered (for example "Hello Simon!"). 
 ## Input
 ![image](https://github.com/user-attachments/assets/b7be8dfa-fe4c-4873-b3e4-c85a1eba0189)
  
