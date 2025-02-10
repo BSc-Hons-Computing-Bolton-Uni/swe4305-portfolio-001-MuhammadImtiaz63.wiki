@@ -1,7 +1,8 @@
 # Introduction
 
 `Week 1 (input/output)`
-# 1. Within the Main.java file, add a line of code within the main method that will output the text "Hello
+# 1. 
+Within the Main.java file, add a line of code within the main method that will output the text "Hello
 World!" to the screen. Compile and execute the program to check that it works as required.
 Commit and push your changes to Main.java to your repository.
 ## Input
