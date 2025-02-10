@@ -94,7 +94,62 @@ Extend exercise 6 from Week 1 to output a message if the user is 18 or older.
 
 ## Output
 ![image](https://github.com/user-attachments/assets/bc29a2d3-3357-49b5-b803-f945daf9c2f9)
-`Week 3 (classes and objects)`
+
+# 2. 
+2. Write a program that enables a student to enter a letter grade (A, B, C, D, E or F), then convert that
+to a university undergraduate classification (1st, 2:1, 2:2, 3rd, ordinary, fail).
+## Input
+
+## Output
+
+
+# 3. 
+Output the digits between the range of 0 to 9 using a loop.
+
+## Input
+
+## Output
+
+
+# 4. 
+Write a program that uses a loop to efficiently print the "seven times multiplication table". 
+## Input
+
+## Output
+
+
+# 5. 
+Now extend the previous program to ask the user to choose which number they would like to see.
+For example, the user would input 5 to then see the five-times-table or could then enter 9 for the
+nine-times-table.
+## Input
+
+## Output
+
+
+# 6. 
+Extend the previous program to include a 'do while' loop that asks the user if they want to restart
+the program (to see a different times table). If the user does not wish to continue, then the
+program should display an appropriate 'goodbye' message.
+## Input
+
+## Output
+
+
+# 7. 
+Write a new program that asks the user to enter an exam mark (0-100). Write conditional
+statements to print out the grade they would achieve from this mark.
+## Input
+
+## Output
+
+
+# 8. 
+Write a program that will print only even numbers from a loop that repeats 10 times.
+## Input
+
+## Output
+
 
 `Week 4 (data structures and collections)`
 
