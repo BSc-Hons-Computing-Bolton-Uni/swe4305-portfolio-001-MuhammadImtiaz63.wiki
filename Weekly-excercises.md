@@ -3,8 +3,7 @@
 `Week 1 (input/output)`
 # 1. 
 Within the Main.java file, add a line of code within the main method that will output the text "Hello
-World!" to the screen. Compile and execute the program to check that it works as required.
-Commit and push your changes to Main.java to your repository.
+World!" to the screen.
 ## Input
 ![image](https://github.com/user-attachments/assets/ff27d80f-19f7-47ba-a53c-334e11628ab4)
 
@@ -99,24 +98,26 @@ Extend exercise 6 from Week 1 to output a message if the user is 18 or older.
 Write a program that enables a student to enter a letter grade (A, B, C, D, E or F), then convert that
 to a university undergraduate classification (1st, 2:1, 2:2, 3rd, ordinary, fail).
 ## Input
+![image](https://github.com/user-attachments/assets/8df30d6d-1652-46a6-8b53-9cb7659e177f)
 
 ## Output
-
+![image](https://github.com/user-attachments/assets/40c029a8-580b-4f62-bb40-5b2ea35eaa35)
 
 # 3. 
 Output the digits between the range of 0 to 9 using a loop.
-
 ## Input
+![image](https://github.com/user-attachments/assets/c6b7e8c5-ec53-4e96-9e6b-56bdf2bb2cc0)
 
 ## Output
-
+![image](https://github.com/user-attachments/assets/e47961fe-4643-4d9b-8880-c0c5359584c5)
 
 # 4. 
 Write a program that uses a loop to efficiently print the "seven times multiplication table". 
 ## Input
+![image](https://github.com/user-attachments/assets/782f9613-96b5-4900-bf26-3efec5b1b694)
 
 ## Output
-
+![image](https://github.com/user-attachments/assets/badeba60-6ea6-43d9-88b6-338c20ad3ba9)
 
 # 5. 
 Now extend the previous program to ask the user to choose which number they would like to see.
