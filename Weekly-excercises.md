@@ -101,7 +101,7 @@ to a university undergraduate classification (1st, 2:1, 2:2, 3rd, ordinary, fail
 ![image](https://github.com/user-attachments/assets/8df30d6d-1652-46a6-8b53-9cb7659e177f)
 
 ## Output
-![image](https://github.com/user-attachments/assets/40c029a8-580b-4f62-bb40-5b2ea35eaa35)
+![image](https://github.com/user-attachments/assets/140731e7-a18e-4a52-8c45-436df6eb592d)
 
 # 3. 
 Output the digits between the range of 0 to 9 using a loop.
