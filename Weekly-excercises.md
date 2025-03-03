@@ -1,6 +1,6 @@
 # Introduction
 
-##Week 1 (input/output)
+## Week 1 (input/output)
 # 1. 
 Within the Main.java file, add a line of code within the main method that will output the text "Hello
 World!" to the screen.
@@ -85,7 +85,7 @@ should display how much money the user will have after the interest is paid at t
 ## Output 
 ![image](https://github.com/user-attachments/assets/9bb9fecc-9a90-40ad-8f67-97c570592da9)
 
-##Week 2 (iteration/selection)
+## Week 2 (iteration/selection)
 # 1. 
 Extend exercise 6 from Week 1 to output a message if the user is 18 or older.
 ## Input
