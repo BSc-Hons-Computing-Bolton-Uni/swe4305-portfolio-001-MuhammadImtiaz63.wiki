@@ -164,5 +164,13 @@ Write a program that will print only even numbers from a loop that repeats 10 ti
 ![image](https://github.com/user-attachments/assets/589afddb-46e3-4ef2-9731-b28db6e2a8b5)
 
 ## Week 4 (data structures and collections)
+# Input 
+
+# Output 
 
 ## Week 5 (consolidation)
+# Input 
+![image](https://github.com/user-attachments/assets/665e00ce-7270-42a2-9b91-0f887557b2ec)
+![image](https://github.com/user-attachments/assets/804dc910-ab4e-416b-964d-4874c22b75b5)
+
+# Output 
