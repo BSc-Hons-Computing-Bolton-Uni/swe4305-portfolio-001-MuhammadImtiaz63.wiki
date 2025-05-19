@@ -22,9 +22,9 @@ Polymorphism
 Polymorphism allows the same method or function to behave differently depending on the object that is using it. 
 There are two main types of polymorphism:
 
-1. Compile time (or static) polymorphism: it is usually achieved through method overloading (having multiple methods with the same name but different parameters).
+A. Compile time (or static) polymorphism: it is usually achieved through method overloading (having multiple methods with the same name but different parameters).
 
-2. Run time (or dynamic) polymorphism: usually achieved through method overriding (a subclass provides its own version of a method from its parent class).
+B. Run time (or dynamic) polymorphism: usually achieved through method overriding (a subclass provides its own version of a method from its parent class).
 
 For example, a method called makeSound() might produce different sounds for a Dog object “bark” and a Cat object “meow”, even though the method name is the same. Overall polymorphism improves flexibility and allows for more generic code. It is especially useful when working with collections of different objects that share the same base class or interface.
 
