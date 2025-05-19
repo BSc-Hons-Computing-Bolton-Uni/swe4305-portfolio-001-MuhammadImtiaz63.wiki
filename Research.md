@@ -4,7 +4,7 @@
 Core principles of object oriented programming and design
 Object oriented programming (OOP) is an important concept in modern software development. It helps developers create software that is well organised, easier to maintain, and capable of growing over time. This research will explain the principles of object oriented programming and design, and how these principles are used in practical software development.
 
-1.What is object oriented programming?
+# What is object oriented programming?
 
 Object oriented programming is a programming model based on the idea of “objects”. An object is a unit of code that has both data (called properties or attributes) and actions (called methods or functions) that can be performed on or by that data. OOP allows a software to be built in a way that imitates real world systems. For example, in a banking application a person has an object called “Account” that contains information like the account number and balance and also actions such as deposit and withdrawal. OOP became popular with programming languages like c++, java, and python. It is different from older programming approaches like procedural programming where programs are built around functions or procedures instead of around data.
 
