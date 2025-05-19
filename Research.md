@@ -51,5 +51,3 @@ In large software projects, multiple developers often work together. OOP makes c
 # Conclusion
 
 Overall object oriented programming is a powerful approach that allows developers to build software that is organised, secure and easy to manage. The four core principles: encapsulation, abstraction, inheritance, and polymorphism work together to provide a framework for designing systems that mirror the real world.
-
-# Reflection
