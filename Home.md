@@ -1,3 +1,3 @@
 # Introduction
 
-``In this assessment, I will be working on the theory and practice of object-oriented programming by completing a portfolio consisting of weekly exercises, projects, research reporting, and module review. I understand that I am required to work individually, making time management essential. I have carefully read this document to ensure that I am clear about what I need to do and what I need to submit before attempting the assessment.``
+In this assessment, I will be working on the theory and practice of object oriented programming by completing a portfolio consisting of weekly exercises, projects, research reporting, and module review. I understand that I am required to work individually, making time management essential. I have carefully read this document to ensure that I am clear about what I need to do and what I need to submit before attempting the assessment.
