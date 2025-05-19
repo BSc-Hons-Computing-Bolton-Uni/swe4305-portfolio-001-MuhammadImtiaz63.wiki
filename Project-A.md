@@ -1,5 +1,15 @@
 # Introduction
 
 # Diagrams 
+## Class Diagram
+![image](https://github.com/user-attachments/assets/9dc32fa4-2a08-4dd1-8051-55994f676079)
+
+## Class Diagram Code
+![image](https://github.com/user-attachments/assets/a04a8f66-ec65-42f0-ab87-04be7de3a7e7)
+
 ## Use Case Diagram 
 ![image](https://github.com/user-attachments/assets/33ff69d8-7ae4-4b2c-bffe-41fe27ea9bd0)
+
+## Use Case description table 
+
+ 
