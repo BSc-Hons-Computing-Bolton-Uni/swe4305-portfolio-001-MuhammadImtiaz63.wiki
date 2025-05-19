@@ -1,4 +1,3 @@
-REFERENCES
 Booch, G., 2007. Object-Oriented Analysis and Design with Applications. 3rd ed. Boston: Addison-Wesley.
 
 
