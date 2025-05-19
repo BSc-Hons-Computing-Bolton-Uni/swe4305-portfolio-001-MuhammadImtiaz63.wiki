@@ -5,9 +5,11 @@ Core principles of object oriented programming and design
 Object oriented programming (OOP) is an important concept in modern software development. It helps developers create software that is well organised, easier to maintain, and capable of growing over time. This research will explain the principles of object oriented programming and design, and how these principles are used in practical software development.
 
 1. What is object oriented programming?
+
 Object oriented programming is a programming model based on the idea of “objects”. An object is a unit of code that has both data (called properties or attributes) and actions (called methods or functions) that can be performed on or by that data. OOP allows a software to be built in a way that imitates real world systems. For example, in a banking application a person has an object called “Account” that contains information like the account number and balance and also actions such as deposit and withdrawal. OOP became popular with programming languages like c++, java, and python. It is different from older programming approaches like procedural programming where programs are built around functions or procedures instead of around data.
 
 2. Core principles of object oriented programming
+
 There are four main principles of OOP which are encapsulation, abstraction, inheritance and polymorphism. Each principle has an important role in how software is designed and structured.
 
 Encapsulation
@@ -30,6 +32,7 @@ B. Run time (or dynamic) polymorphism: usually achieved through method overridin
 For example, a method called makeSound() might produce different sounds for a Dog object “bark” and a Cat object “meow”, even though the method name is the same. Overall polymorphism improves flexibility and allows for more generic code. It is especially useful when working with collections of different objects that share the same base class or interface.
 
 3. Practical applications in software development
+
 Understanding the core principles of OOP is important but it’s also important to see how they are used in real software development. Here are some common ways these principles are applied:
 
 Building scalable applications
@@ -48,6 +51,7 @@ Enabling team collaboration
 In large software projects, multiple developers often work together. OOP makes collaboration easier by dividing the system into objects and classes so each team member can work on a specific part without interfering with others.
 
 4. Conclusion
+
 Overall object oriented programming is a powerful approach that allows developers to build software that is organised, secure and easy to manage. The four core principles: encapsulation, abstraction, inheritance, and polymorphism work together to provide a framework for designing systems that mirror the real world.
 
 # Reflection
