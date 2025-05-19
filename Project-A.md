@@ -1,5 +1,14 @@
 # Introduction
 
+In this project, I will create a simple Java console application that works like a basic music streaming service. I will build a system that can store and manage a list of songs. Each song will include the artist's name, the title of the song, and the number of times it has been played.
+
+The main features of this application will include:
+
+1. Add a new song to a list of songs.
+2. Remove a song from the list of songs.
+3. Print a list of all songs stored.
+4. Print a list of songs over a given number of plays.
+
 # Diagrams 
 ## Class Diagram
 ![image](https://github.com/user-attachments/assets/9dc32fa4-2a08-4dd1-8051-55994f676079)
