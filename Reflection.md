@@ -10,7 +10,7 @@ One challenge I faced during Project A and Project B was poor time management. B
 
 Other than the projects I wrote a 1000 word research report on the core principles of object oriented programming and design. This improved my understanding of abstraction, encapsulation, inheritance, and polymorphism, and their role in creating maintainable, flexible software. For example, encapsulation protected data in Song and Student classes, while polymorphism in Module.calculateGrade() supported varied grade calculations. Applying these principles made my code modular and extensible. 
 
-To improve both applications, I identified five limitations/extensions:
+To improve both programs i identified five limitations/extensions:
 1. Graphical user interface (GUI): console based interfaces limit accessibility. A JavaFX GUI would improve usability, enabling intuitive interactions like drag and drop playlists or visual grade dashboards.
 
 2. Data persistence: data is lost on program termination. Adding file storage or a database like SQLite would save song collections or student records, essential for real world use.
