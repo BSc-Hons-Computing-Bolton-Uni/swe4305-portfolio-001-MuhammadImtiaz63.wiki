@@ -1,6 +1,4 @@
-# Introduction
-
-# Brief report
+# Brief report (OOP)
 Core principles of object oriented programming and design
 Object oriented programming (OOP) is an important concept in modern software development. It helps developers create software that is well organised, easier to maintain, and capable of growing over time. This research will explain the principles of object oriented programming and design, and how these principles are used in practical software development.
 
