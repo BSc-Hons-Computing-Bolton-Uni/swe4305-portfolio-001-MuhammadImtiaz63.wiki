@@ -36,4 +36,4 @@ The main features of this system will include:
 ![image](https://github.com/user-attachments/assets/1b11af25-6788-40c0-af25-69563bc204b3)
 
 # Presentation video
-https://youtu.be/gJsMg0-KLsQ
+https://youtu.be/gJsMg0-KLsQ  (please watch the video in 1080p or more for better quality)
