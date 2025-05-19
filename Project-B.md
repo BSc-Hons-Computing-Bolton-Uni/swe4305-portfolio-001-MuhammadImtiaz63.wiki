@@ -1,5 +1,15 @@
 # Introduction
 
+In this project, I will design and develop a console based Java application to manage student marks and grades for the BSc (Hons) Computing course at Bolton University. The goal is to create a user-friendly, efficient, and reliable system that helps keep track of student performance across different modules over the three year programme.
+
+The main features of this system will include:
+
+* Adding, editing, and deleting students and modules.
+* Entering and updating student marks.
+* Automatically calculating and displaying grades based on a set grading system.
+* Showing the mean, minimum, and maximum marks for each module.
+* Displaying a grade profile showing how students performed in each module.
+
 # Diagrams 
 ## Class Diagram
 ![image](https://github.com/user-attachments/assets/761cf853-7b83-46fa-87a6-6fb482f4ab96)
